@@ -1,177 +1,94 @@
-# Deepfake Detector
+# Deepfake TruthLens
 
-> **AI-Powered Deepfake Detection & Digital Trust Verification Platform**
+> **Hackathon group project · Frontend development**
 
-Deepfake Detector is an intelligent web application designed to analyze digital media and help users distinguish authentic content from AI-generated or manipulated images.
+Deepfake TruthLens is a group hackathon project exploring how a digital-media verification experience could help people understand potentially manipulated or AI-generated content.
 
-By leveraging modern AI technologies and an intuitive user interface, the platform helps users identify potentially deceptive media, verify digital content, and promote trust in the digital world.
+This repository contains the web frontend built with React and TypeScript. The interface presents a landing experience, an analysis-report dashboard concept, explanatory sections, and developer/API information.
 
----
+## My contribution
 
-## ✨ Features
+**Role: Frontend Developer**
 
-- 🔍 AI-powered deepfake image analysis
-- 📊 Confidence score for authenticity detection
-- ⚡ Fast and responsive image analysis
-- 🎨 Modern, clean, and intuitive user interface
-- 📱 Fully responsive across devices
-- 🌙 Smooth interactions and elegant user experience
-- 🔒 Privacy-focused architecture
-- 🚀 Optimized performance using Vite
+My contribution to the group project was frontend development. This repository should be understood as collaborative hackathon work, not a solo project.
 
----
+## Frontend experience
 
-## 🛠️ Tech Stack
+The current interface includes:
 
-### Frontend
-- React
+- A landing page introducing the Deepfake TruthLens concept.
+- An analysis-report screen with visual sections for verdicts, charts, visual/timeline/voice analysis, and AI insights.
+- An informational page presenting the proposed detection-model concepts.
+- A developer API information page with illustrative endpoint and request/response examples.
+- Responsive layouts, animated UI elements, and a dark visual theme.
+
+**Implementation note:** The analysis report, confidence values, model descriptions, and API examples currently shown in the interface are presentation/demo content. This repository contains the frontend; it does not establish that a production deepfake-detection backend or the documented API endpoints are connected and operational. Treat the interface as a hackathon frontend prototype unless a working service is separately demonstrated.
+
+## Tech stack
+
+- React 18
 - TypeScript
 - Vite
 - Tailwind CSS
-- shadcn/ui
+- shadcn/ui and Radix UI components
+- Framer Motion
+- React Router
+- Lucide icons
+- Three.js / React Three Fiber
 
-### Development Tools
+## Run locally
+
+### Prerequisites
+
 - Node.js
 - npm
-- ESLint
-- Git & GitHub
 
----
-
-## 📂 Project Structure
-
-```text
-deepfake-detector/
-│
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   ├── hooks/
-│   ├── lib/
-│   └── App.tsx
-│
-├── package.json
-├── vite.config.ts
-├── tailwind.config.js
-└── README.md
-```
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the Repository
+### Setup
 
 ```bash
-git clone https://github.com/shreeyasriram10/deepfake-truthlens.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd deepfake-truthlens
-```
-
-### 3. Install Dependencies
-
-```bash
+git clone https://github.com/ajaysreeramv-png/deepfake.git
+cd deepfake
 npm install
-```
-
-### 4. Start the Development Server
-
-```bash
 npm run dev
 ```
 
-The application will be available at:
+Vite will print the local development URL in the terminal (typically `http://localhost:5173`).
+
+### Available scripts
+
+```bash
+npm run dev       # Start the development server
+npm run build     # Type-check and create a production build
+npm run typecheck # Run the TypeScript check
+npm run lint      # Run ESLint
+npm run preview   # Preview the production build
+```
+
+## Project structure
 
 ```text
-http://localhost:5173
+src/
+├── components/
+│   ├── common/
+│   ├── layout/
+│   ├── results/
+│   ├── sections/
+│   ├── three/
+│   └── ui/
+├── hooks/
+├── lib/
+├── pages/
+│   ├── AboutPage.tsx
+│   ├── ApiPage.tsx
+│   ├── LandingPage.tsx
+│   └── ResultsPage.tsx
+├── App.tsx
+└── main.tsx
 ```
 
----
+## Project context
 
-## 📸 Screenshots
+- **Project type:** Hackathon group project
+- **My role:** Frontend development
+- **Repository:** [ajaysreeramv-png/deepfake](https://github.com/ajaysreeramv-png/deepfake)
 
-Add screenshots of the application to showcase its interface and detection capabilities.
-
-| Home Page | Detection Result |
-|-----------|------------------|
-| Add Screenshot | Add Screenshot |
-
----
-
-## 🎯 Use Cases
-
-- Detect potentially AI-generated images
-- Identify manipulated digital media
-- Verify image authenticity
-- Support journalism and fact-checking
-- Improve cybersecurity awareness
-- Promote digital content verification
-- Educational demonstrations and research
-
----
-
-## 🌟 Future Enhancements
-
-- 🎥 Video deepfake detection
-- 🎙️ Audio deepfake detection
-- 📄 PDF and document verification
-- 🌐 Browser extension
-- 🔗 API integration
-- 🔐 User authentication
-- 📊 Detection history
-- ☁️ Cloud deployment
-- 🌍 Multi-language support
-- 📑 Explainable AI detection reports
-
----
-
-## 🤝 Contributing
-
-Contributions and improvements are welcome.
-
-To contribute:
-
-1. Fork the repository.
-2. Create a new feature branch.
-
-```bash
-git checkout -b feature/your-feature
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push your branch.
-
-```bash
-git push origin feature/your-feature
-```
-
-5. Open a Pull Request.
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-
-### 🛡️ Building Trust in the Age of AI
-
-**Detect • Verify • Protect**
-
-**Deepfake Detector**
-
-</div>
